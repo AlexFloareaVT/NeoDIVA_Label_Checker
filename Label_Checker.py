@@ -5,7 +5,7 @@ import sys
 
 # Global phonemes shared across all languages
 GLOBAL_PHONEMES = {
-    'AP', 'SP', 'q', 'vf', 'trash', 'vtrash', 'ctrash', 'cl'
+    'AP', 'SP', 'vf', 'trash', 'vtrash', 'ctrash', 'cl', 'EP', 'exh', 'GS'
 }
 
 # Phonemes separated by language
